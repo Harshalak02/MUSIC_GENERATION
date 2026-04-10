@@ -16,16 +16,16 @@ CHECKPOINT_DIR = "/kaggle/working/checkpoints"
 # ─────────────────────────────────────────────
 #  HUGGING FACE
 # ─────────────────────────────────────────────
-HF_READ_TOKEN  = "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"
-HF_WRITE_TOKEN = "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"
+# HF_READ_TOKEN  = 
+# HF_WRITE_TOKEN = 
 HF_REPO_ID     = "suyashnpande/cinematic-music-descriptor-v2"  # NEW: v2 repos, won't overwrite v1
 HF_MODEL_CARD  = True
 
 # ─────────────────────────────────────────────
 #  WANDB
 # ─────────────────────────────────────────────
-WANDB_API_KEY  = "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"
-WANDB_ENTITY   = "suyashnpande-iiit-hyderabad"
+# WANDB_API_KEY  = 
+# WANDB_ENTITY   = "suyashnpande-iiit-hyderabad"
 WANDB_PROJECT  = "Project_Music_Descriptors_v2"   # NEW: won't overwrite v1 runs
 
 # ─────────────────────────────────────────────
